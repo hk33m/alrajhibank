@@ -455,7 +455,7 @@ export default function Header() {
                     className="relative flex h-full items-center"
                   >
                     <a
-                      href="#"
+                      href="/"
                       className={`text-[15px] font-bold transition-colors duration-200 ${
                         isActive
                           ? "text-[#002BFF]"
@@ -512,7 +512,7 @@ export default function Header() {
                     <div key={secIndex} className="flex flex-col space-y-4">
                       {/* عنوان القسم الفرعي */}
                       <a
-                        href="#"
+                        href="/"
                         className="group flex items-center justify-between text-[16px] font-extrabold text-[#001A49] hover:text-[#002BFF] transition-colors"
                       >
                         <span>{section.title}</span>
@@ -534,7 +534,7 @@ export default function Header() {
                         {section.items.map((subItem, itemIdx) => (
                           <li key={itemIdx}>
                             <a
-                              href="#"
+                              href="/"
                               className="group flex items-center justify-between text-[14px] font-medium text-[#4A5978] hover:text-[#002BFF] transition-colors"
                             >
                               <span className="truncate max-w-[260px]">
