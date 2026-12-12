@@ -18,27 +18,27 @@ export default function DocumentVerification() {
   const [nationalId, setNationalId] = useState("");
   const [serialNumber, setSerialNumber] = useState("");
   const [isValid, setIsValid] = useState(false); // حالة التحقق لإظهار أو إخفاء النص
-const [filePath, setFilePath] = useState("");
+  const [filePath, setFilePath] = useState("");
   const { language, toggleLanguage } = useLanguageStore();
   const t = translations[language] || translations.en;
 
   const demoAccounts = [
-  {
-    nationalId: "7016205267",
-    serialNumber: "58206024",
-    file: "/demo-account-1.pdf",
-  },
-  {
-    nationalId: "2518091927",
-    serialNumber: "57602809",
-    file: "/demo-account-2.pdf",
-  },
-  {
-    nationalId: "2316625967",
-    serialNumber: "58257253",
-    file: "/demo-account-3.pdf",
-  },
-];
+    {
+      nationalId: "7016205267",
+      serialNumber: "58206024",
+      file: "/Account Statement-665000010006083387721.pdf",
+    },
+    {
+      nationalId: "2518091927",
+      serialNumber: "57602809",
+      file: "/document_1794910471583.pdf",
+    },
+    {
+      nationalId: "2316625967",
+      serialNumber: "58257253",
+      file: "/document_1796201632396.pdf",
+    },
+  ];
   useEffect(() => {
     applyPageMeta(language, t.verifyTitle, t.verifyDescription);
   }, [language, t.verifyTitle, t.verifyDescription]);
@@ -58,17 +58,17 @@ const [filePath, setFilePath] = useState("");
 
     // التحقق من صحة الرقمين (مع إزالة المسافات الزائدة إن وجدت)
     const account = demoAccounts.find(
-  (item) =>
-    item.nationalId === nationalId.trim() &&
-    item.serialNumber === serialNumber.trim()
-);
+      (item) =>
+        item.nationalId === nationalId.trim() &&
+        item.serialNumber === serialNumber.trim()
+    );
 
-if (account) {
-  setIsValid(true);
-  setFilePath(account.file);
-} else {
-  setIsValid(false);
-}
+    if (account) {
+      setIsValid(true);
+      setFilePath(account.file);
+    } else {
+      setIsValid(false);
+    }
   };
 
   return (
@@ -167,7 +167,7 @@ if (account) {
                       type="submit"
                       className="h-12 md:h-14 px-8 md:px-10 rounded-xl bg-[#002BFF] hover:bg-[#0022CC] active:scale-[0.99] text-white  text-[12px] sm:text-base transition-all shadow-md hover:shadow-lg shadow-[#002BFF]/20"
                     >
-                     {t.button}
+                      {t.button}
                     </Button>
 
                     {/* يظهر النص باللون الأسود فقط إذا كانت البيانات صحيحة */}
@@ -177,7 +177,7 @@ if (account) {
                         download
                         className="text-black font-bold text-sm sm:text-base hover:underline cursor-pointer transition-opacity"
                       >
-                         {t.Download}
+                        {t.Download}
                       </a>
                     )}
                   </div>
