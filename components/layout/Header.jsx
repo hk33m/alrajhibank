@@ -456,10 +456,10 @@ export default function Header() {
                   >
                     <a
                       href="/"
-                      className={`text-[15px] font-bold transition-colors duration-200 ${
+                      className={`text-[15px]  transition-colors duration-200 ${
                         isActive
                           ? "text-[#002BFF]"
-                          : "text-[#001A49] hover:text-[#002BFF]"
+                          : "text-[#000000] hover:text-[#002BFF]"
                       }`}
                     >
                       {item}

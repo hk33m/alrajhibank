@@ -233,7 +233,7 @@ export default function Footer() {
         </div>
 
         {/* CONTACT CARD */}
-        <div className="mb-8 rounded-[30px] bg-white px-6 py-10 shadow-[0_0_18px_rgba(24,45,95,0.07)] md:px-5 md:py-10">
+        <div className="mb-8 rounded-[30px] bg-white px-6 py-10 shadow-[0_0_18px_rgba(24,45,95,0.07)] md:px-5 md:py-14">
 
           <div className="grid grid-cols-1 gap-8 text-center justify-between md:grid-cols-[repeat(4,max-content)] lg:grid-cols-[repeat(5,max-content)] md:gap-5">
             {f.contacts.map((contact, index) => (

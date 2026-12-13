@@ -80,7 +80,7 @@ export default function DocumentVerification() {
         className="w-full min-h-screen bg-[#F6F9FC] font-sans"
       >
         {/* ================= قسم البانر العلوي (Hero Section) ================= */}
-        <section className="relative w-full bg-white overflow-hidden min-h-[280px] md:min-h-[380px] flex items-center">
+        <section className="relative w-full bg-white overflow-hidden min-h-[280px] md:min-h-[500px] flex items-center">
           {/* الشكل الهندسي المائل في الخلفية */}
           <div
             className="absolute top-0 left-0 w-[85%] md:w-[58%] h-[85%] md:h-full bg-gradient-to-br from-[#F2F5FA] to-[#F8FAFC] rounded-br-[120px] md:rounded-br-[220px] pointer-events-none z-0 transform -skew-x-12 md:-skew-x-20 -translate-x-10"
@@ -90,12 +90,12 @@ export default function DocumentVerification() {
           <div className="container mx-auto px-4 md:px-12 lg:px-20 relative z-10 w-full h-full">
             <div className="flex flex-col md:flex-row items-center justify-between gap-8">
               {/* النصوص (العنوان والوصف الفرعي) */}
-              <div className="w-full md:w-1/2 py-12 md:py-0">
-                <h1 className="text-2xl  sm:text-4xl md:text-[44px] font-extrabold text-[#001A49] leading-[1.35] tracking-tight mb-3 md:mb-4">
+              <div className="w-full md:w-1/3 py-12 md:py-0">
+                <h1 className="text-2xl  sm:text-4xl md:text-[3rem] font-extrabold text-[#001A49] leading-[1.35] tracking-tight mb-3 md:mb-4">
                   {t.t1}
                   <br className="hidden md:inline" />
                 </h1>
-                <p className="text-sm  sm:text-base md:text-lg text-[#5A6B8C] font-medium">
+                <p className="text-sm  sm:text-base md:text-lg text-[#5A6B8C] ">
                   {t.t1}
                 </p>
               </div>
@@ -111,8 +111,8 @@ export default function DocumentVerification() {
         </section>
 
         {/* ================= قسم بطاقة النموذج (Form Section) ================= */}
-        <section className="w-full py-10 md:py-20 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
+        <section className="w-full py-10 md:pt-80 md:pb-20 px-4 sm:px-6 lg:px-8">
+          <div className=" mx-8">
             <Card className="bg-white border-none rounded-[20px] md:rounded-[24px] shadow-[0_12px_40px_rgba(0,26,73,0.05)]">
               <CardContent className="p-6 sm:p-10 md:p-14">
                 <form onSubmit={handleSubmit} className="space-y-8 md:space-y-10">
@@ -120,9 +120,9 @@ export default function DocumentVerification() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
                     {/* الحقل الأول: رقم الهوية / الإقامة / المنشأة */}
                     <div className="flex flex-col space-y-3 text-right">
-                      <Label
+                      <Label  
                         htmlFor="national-id"
-                        className="text-[#001A49] text-[12px] sm:text-base pr-1"
+                        className="text-[#001A49] text-[12px] sm:text-[.875rem] pr-1 "
                       >
                         {t.input1}
                       </Label>
@@ -143,7 +143,7 @@ export default function DocumentVerification() {
                     <div className="flex flex-col space-y-3 text-right">
                       <Label
                         htmlFor="serial-number"
-                        className="text-[#001A49] text-[12px] sm:text-base pr-1"
+                        className="text-[#001A49] text-[12px] sm:text-[.875rem]  pr-1"
                       >
                         {t.input2}
                       </Label>
@@ -165,7 +165,7 @@ export default function DocumentVerification() {
                   <div className="flex flex-col items-center justify-center pt-2 space-y-4">
                     <Button
                       type="submit"
-                      className="h-12 md:h-14 px-8 md:px-10 rounded-xl bg-[#002BFF] hover:bg-[#0022CC] active:scale-[0.99] text-white  text-[12px] sm:text-base transition-all shadow-md hover:shadow-lg shadow-[#002BFF]/20"
+                      className="h-12 md:h-12 px-8 md:px-8 rounded-xl bg-[#002BFF] hover:bg-[#0022CC] active:scale-[0.99] text-white  text-[12px] sm:text-[.875rem] transition-all shadow-md hover:shadow-lg shadow-[#002BFF]/20"
                     >
                       {t.button}
                     </Button>
@@ -175,7 +175,7 @@ export default function DocumentVerification() {
                       <a
                         href={filePath}
                         download
-                        className="text-black font-bold text-sm sm:text-base hover:underline cursor-pointer transition-opacity"
+                        className="text-black  text-sm sm:text-[.875rem] hover:underline cursor-pointer transition-opacity"
                       >
                         {t.Download}
                       </a>
